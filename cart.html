@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cart</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: linear-gradient(to right, #fce3ec, #ffe9f7);
+      padding: 20px;
+    }
+ nav a {
+         color: rgb(21, 197, 197);
+         text-decoration: none;
+         margin-left: 20px;
+         font-weight: 600;
+         transition: color 0.3s;
+
+        }
+          nav a:hover {
+            color: #99acff;
+          }
+    h1 {
+      text-align: center;
+    }
+
+    .cart-item {
+      background: white;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 400px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .cart-item img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .remove-btn {
+      background: red;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .remove-btn:hover {
+      background: darkred;
+    }
+    
+    /* Extra Small Devices (Phones, <576px) */
+    @media (max-width: 575.98px) {
+      h1 {
+        font-size: 1.5rem;
+      }
+
+      .cart-item {
+        padding: 15px;
+        max-width: 95%;
+        font-size: 14px;
+      }
+
+      .remove-btn {
+        padding: 6px 12px;
+        font-size: 14px;
+      }
+    }
+
+    /* Small Devices (Phones landscape and small tablets) */
+    @media (min-width: 576px) and (max-width: 767.98px) {
+      .cart-item {
+        max-width: 90%;
+        font-size: 15px;
+      }
+    }
+
+    /* Medium Devices (Tablets) */
+    @media (min-width: 768px) and (max-width: 991.98px) {
+      .cart-item {
+        max-width: 600px;
+        font-size: 16px;
+      }
+    }
+
+    /* Large Devices (Desktops) */
+    @media (min-width: 992px) and (max-width: 1199.98px) {
+      .cart-item {
+        max-width: 500px;
+      }
+    }
+
+    /* Extra Large Devices (XL Screens) */
+    @media (min-width: 1200px) {
+      .cart-item {
+        max-width: 400px;
+      }
+    }
+  </style>
+</head>
+<body>
+ <div class="card">
+  
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="product.html">Product</a>
+            <a href="about.html">About</a>
+            <a href="cart.html">Cart</a>
+    </div>
+
+  <h1>Your Cart</h1>
+
+  <div id="cart-container">
+    <!-- Product will be inserted here -->
+  </div>
+
+</body>
+</html>

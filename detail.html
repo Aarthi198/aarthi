@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Details</title>
+  <link rel="stylesheet" href="style.css">
+ 
+  <style>
+  body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(145deg, #ffe6f0, #f0e6ff);
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.product-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(2, 2, 2, 2);
+  width: 250px;
+  padding: 15px;
+  text-align: center;
+  text-decoration: none;
+  color: #000;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product-card h2 {
+  font-size: 18px;
+  margin: 15px 0 10px;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: bold;
+  color: green;
+}
+
+.discount {
+  color: red;
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+.view-button {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 20px;
+  background-color: purple;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.view-button:hover {
+  background-color: #5e1f84;
+}
+
+.product-detail-container {
+  display: flex;
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  align-items: center;
+}
+
+.detail-image {
+  width: 300px;
+  border-radius: 8px;
+}
+
+.detail-info {
+  max-width: 500px;
+}
+
+.description {
+  margin: 20px 0;
+  color: #555;
+}
+.original-price {
+    text-decoration: line-through;
+    color: gray;
+    font-size: 14px;
+    margin-left: 10px;
+   }
+   nav a {
+         color: rgb(21, 197, 197);
+         text-decoration: none;
+         margin-left: 20px;
+         font-weight: 600;
+         transition: color 0.3s;
+         
+        }
+          nav a:hover {
+            color: #99acff;
+          }
+          /* MEDIA QUERIES FOR RESPONSIVENESS */
+
+/* Small devices (phones, less than 600px) */
+@media (max-width: 600px) {
+  .product-detail-container {
+    flex-direction: column;
+    padding: 15px;
+    gap: 20px;
+  }
+
+  .detail-image {
+    width: 100%;
+    height: auto;
+  }
+
+  .detail-info {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .view-button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  nav a {
+    margin: 0;
+  }
+}
+
+/* Medium devices (tablets, 601px - 991px) */
+@media (min-width: 601px) and (max-width: 991px) {
+  .product-detail-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .detail-image {
+    width: 45%;
+    height: auto;
+  }
+
+  .detail-info {
+    width: 50%;
+  }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+  .product-detail-container {
+    flex-direction: row;
+  }
+
+  .detail-image {
+    width: 300px;
+  }
+
+  .detail-info {
+    max-width: 500px;
+  }
+}
+
+</style>
+</head>
+<body>
+      <div class="card">
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="product.html">Product</a>
+            <a href="about.html">About</a>
+            <a href="cart.html">Cart</a>
+    </div>
+  <div class="product-detail-container">
+    <img src="img.jpg" alt="HP Laptop" class="detail-image">
+    <div class="detail-info">
+      <h2>HP Laptop</h2>
+      <p class="price">₹30,650 <span class="original-price">₹45,995</span><span class="discount">-33%</span></p>
+      <p class="description">
+        HP 15, AMD Ryzen 3 7320U (8GB LPDDR5, 512GB SSD) FHD, Anti-Glare, Micro-Edge, 15.6"/39.6cm, Win 11, Office 21, Silver, 1.59kg, fc0154AU, AMD Radeon Graphics, 1080p FHD Camera Laptop.
+      </p>
+      <a href="cart.html" class="view-button">Add to Cart</a>
+    </div>
+  </div>
+  <div class="product-detail-container">
+    <img src="img2.jpg" alt="HP Laptop" class="detail-image">
+    <div class="detail-info">
+      <h2>HP Laptop</h2>
+      <p class="price">₹70,990 <span class="original-price">₹83,705</span><span class="discount">-15%</span></p>
+      <p class="description">
+        HP 15, 13th Gen Intel Core i5-1334U Laptop (16GB DDR4,512GB SSD) Anti-Glare, Micro-edge,15.6''/39.6cm, FHD, Win11,M365,Office24, Silver,1.59kg, Iris Xe Graphics, FHD Camera w/privacy shutter, fd0577TU.
+      </p>
+      <a href="cart.html" class="view-button">Add to Cart</a>
+    </div>
+  </div>
+  <div class="product-detail-container">
+    <img src="hp.jpg" alt="HP Laptop" class="detail-image">
+    <div class="detail-info">
+      <h2>HP Laptop</h2>
+      <p class="price">₹72,990 <span class="original-price">₹99,019</span><span class="discount">-26%</span></p>
+      <p class="description">
+        HP Pavilion x360, 13th Gen Intel Core i5-1335U (16GB DDR4, 1TB SSD) FHD, 14''/35.6 cm, Touchscreen 2-in-1, Win 11, Office 21, Silver, 1.51 kg, ek1010TU, FPR, 5MP Camera, Audio by B&O, Backlit Laptop.
+      </p>
+      <a href="cart.html" class="view-button">Add to Cart</a>
+    </div>
+  </div>
+  <div class="product-detail-container">
+    <img src="leno.jpg" alt="Lenovo Laptop" class="detail-image">
+    <div class="detail-info">
+      <h2>Lenovo Laptop</h2>
+       <p class="price">₹37,990 <span class="original-price">₹68,900</span><span class="discount">-45%</span></p>
+      <p class="description">
+        Lenovo Ideapad 1 AMD Ryzen 5 5625U (16GB RAM/512GB SSD/Windows 11/Office Home 2024/15.6 Inch (39.6Cm)/FHD IPS Display/3Months Game Pass/Grey/1.6Kg), 82R4011CIN/0DIN Laptop.
+      </p>
+      <a href="cart.html" class="view-button">Add to Cart</a>
+    </div>
+  </div>
+  <div class="product-detail-container">
+     <img src="leno2.jpg" alt="Lenovo Laptop" class="detail-image">
+    <div class="detail-info">
+      <h2>Lenovo Laptop</h2>
+      <p class="price">₹26,990 <span class="original-price">₹50,760</span><span class="discount">-47%</span></p>
+      <p class="description">
+        Lenovo V15 AMD Ryzen 3 7320U 15.6" (39.62cm) FHD 250 Nits Antiglare Thin and Light Laptop (8GB/512GB SSD/Windows 11 Home/Arctic Grey/1.63 Kg), 83CQ000XIN.
+      </p>
+      <a href="cart.html" class="view-button">Add to Cart</a>
+    </div>
+  </div>
+  <div class="product-detail-container">
+     <img src="l.jpg" alt="Lenovo Laptop" class="detail-image">
+    <div class="detail-info">
+      <h2>Lenovo Laptop</h2>
+      <p class="price">₹70,990 <span class="original-price">₹96,490</span><span class="discount">-26%</span></p>
+      <p class="description">
+        Lenovo Smartchoice Ideapad 5 2-in-1 13th Gen Intel Core i5-13420H (16GB RAM/512GB SSD/Windows 11/Office Home 2024/WUXGA IPS/14 (35.5cm)/Touchscreen 2-in-1/3Mon.Game Pass/Grey/1.6kg), 83KX0059IN Laptop.
+      </p>
+      <a href="cart.html" class="view-button">Add to Cart</a>
+    </div>
+  </div>
+  <div class="product-detail-container">
+     <img src="dell.jpg" alt="Dell Laptop" class="detail-image">
+    <div class="detail-info">
+      <h2>Dell Laptop</h2>
+      <p class="price">₹36,990 <span class="original-price">₹47,869</span><span class="discount">-23%</span></p>
+      <p class="description">
+        Dell Inspiron 3530 Thin & Light Laptop, 13th Gen Intel Core i3-1305U/8GB/512GB SSD/15.6" (39.62cm) 120Hz Refresh Rate on a FHD IPS Display/Windows 11 + MSO'21+McAfee 15 Month/Carbon Black/1.62kg.
+      </p>
+      <a href="cart.html" class="view-button">Add to Cart</a>
+    </div>
+  </div>
+  <div class="product-detail-container">
+    <img src="dell1.jpg" alt="Dell Laptop" class="detail-image">
+    <div class="detail-info">
+      <h2>Dell Laptop</h2>
+      <p class="price">₹68,910 <span class="original-price">₹88,997</span><span class="discount">-23%</span></p>
+      <p class="description">
+        Dell Inspiron 15-3530 Laptop - 15.6 inch FHD, 13th Gen Intel Core i7-1355U, 16GB DDR4 RAM, 512GB SSD, Backlit Keyboard, Windows 11 Home, Platinum Silver, 1.62 Kg, 1 Year Onsite Hardware Service.
+      </p>
+      <a href="cart.html" class="view-button">Add to Cart</a>
+    </div>
+  </div>
+  <div class="product-detail-container">
+    <img src="dell3.jpg" alt="Dell Laptop" class="detail-image">
+    <div class="detail-info">
+      <h2>Dell Laptop</h2>
+      <p class="price">₹32,911 <span class="original-price">₹50,000</span><span class="discount">-34%</span></p>
+      <p class="description">
+       DELL 14 (2025) Intel Core i3 12th Gen 1215U - (16 GB/512 GB SSD/Intel UHD Graphics/Windows 11 Pro) Thin and Light Business Laptop/14.0" HD Display/Grey/1.5 kg/MS Office 2021/1 Year ADP Warranty.
+      </p>
+      <a href="cart.html" class="view-button">Add to Cart</a>
+    </div>
+  </div>
+<!--Airconditioner-->
+  <div class="product-detail-container">
+    <img src="ac.jpg" alt="Air Conditioner" class="detail-image">
+    <div class="detail-info">
+      <h2>Daikin 1.5 Ton 3 Star Inverter Split AC</h2>
+      <p class="price">₹37,490 <span class="original-price">₹58,400</span><span class="discount">-36%</span></p>
+      <p class="description">
+       Daikin 1.5 Ton 3 Star Inverter Split AC (Copper, PM 2.5 Filter, Triple Display, Dew Clean Technology, Coanda Airflow, 2024 Model, MTKL50U, White)
+      </p>
+      <a href="cart.html" class="view-button">Add to Cart</a>
+    </div>
+  </div>
+  <div class="product-detail-container">
+    <img src="ac1.jpg" alt="Air Conditioner" class="detail-image">
+    <div class="detail-info">
+      <h2>Lloyd 1.0 Ton 3 Star Inverter Split AC </h2>
+      <p class="price">₹29,990 <span class="original-price">₹49,990</span><span class="discount">-40%</span></p>
+       Lloyd 1.0 Ton 3 Star Inverter Split AC (5 in 1 Convertible, Copper, Anti-Viral + PM 2.5 Filter, White with Chrome Deco Strip, GLS12I3FWAEA)
+      </p>
+      <a href="cart.html" class="view-button">Add to Cart</a>
+    </div>
+  </div>
+  <div class="product-detail-container">
+    <img src="ac2.jpg" alt="Air Conditioner" class="detail-image">
+    <div class="detail-info">
+      <h2>Voltas 2 Ton, 3 Star, Inverter Split AC</h2>
+      <p class="price">₹45,490 <span class="original-price">₹89,990</span><span class="discount">-49%</span></p>
+      <p class="description">
+       Voltas 2 Ton, 3 Star, Inverter Split AC (Copper, 4-in-1 Adjustable Mode, Anti-dust Filter, 243V Vectra Elite, White)
+      </p>
+      <a href="cart.html" class="view-button">Add to Cart</a>
+    </div>
+  </div>
+  <div class="product-detail-container">
+    <img src="ac3.jpg" alt="Air Conditioner" class="detail-image">
+    <div class="detail-info">
+      <h2Blue Star 1.2 Ton 3 Star 5 in 1 Convertible Inverter Split AC</h2>
+      <p class="price">₹34,390 <span class="original-price">₹57,500</span><span class="discount">-40%</span></p>
+      <p class="description">
+       Blue Star 1.2 Ton 3 Star 5 in 1 Convertible Inverter Split AC (Copper, Smart Ready, Auto Defrost, Multi Sensors, Stabalizer Free Operations, 2023 Model, IA315YNU, White)
+      </p>
+      <a href="cart.html" class="view-button">Add to Cart</a>
+    </div>
+  </div>
+  <div class="product-detail-container">
+    <img src="ac4.jpg" alt="Air Conditioner" class="detail-image">
+    <div class="detail-info">
+      <h2> Godrej 2 Ton 5 Star Split AC</h2>
+            <p class="price">₹50,490 <span class="original-price">₹69,000</span><span class="discount">-27%</span></p>
+      <p class="description">
+       Godrej 2 Ton 5 Star, 5 Years Comprehensive Warranty, AI Powered, 5-In-1 Convertible Cooling, 4 Way Air Swing, Heavy Duty Cooling At 52°C, Inverter Split AC (Copper, EI 24LINV5R32-WWR, White)
+      </p>
+      <a href="cart.html" class="view-button">Add to Cart</a>
+    </div>
+  </div>
+  <div class="product-detail-container">
+    <img src="ac5.jpg" alt="Air Conditioner" class="detail-image">
+    <div class="detail-info">
+      <h2>Carrier 1 Ton 3 Star AI Flexicool Inverter Split AC</h2>
+     <p class="price">₹33,990 <span class="original-price">₹44,490</span><span class="discount">-24%</span></p>
+      <p class="description">
+       Carrier 1 Ton 3 Star AI Flexicool Inverter Split AC (Copper, Convertible 4-in-1 Cooling,Dual Filtration with HD & PM 2.5 Filter, Auto Cleanser, ESTER Exi - CAI12ER3R33F0,White)
+      </p>
+      <a href="cart.html" class="view-button">Add to Cart</a>
+    </div>
+  </div>
+</body>
+</html>
+

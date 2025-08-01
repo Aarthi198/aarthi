@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce website</title>
+    <link rel="icon" type="image/jpg" href="image.jpg">
+    <style>
+        body {
+            background: linear-gradient(150deg, pink, purple);
+            font-family: popins, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 700px;
+            margin: 0;
+        }
+        .card {
+            font-family: popins, sans-serif;
+            backdrop-filter: blur(90px);
+            background : linear-gradient(150deg, pink, purple);
+            color: #333;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(2, 2, 2,0.2);
+            width: 400px;
+            height: auto;
+            text-align: center;
+        }
+        .card input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 8px;
+            outline: none;
+        }
+        .card button, .card input[type="submit"] {
+            padding: 10px 20px;
+            margin: 5px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background-color: #6a0dad;
+            color: white;
+        }
+        .card a {
+            color: white;
+            text-decoration: none;
+        }
+    /* Media Query for responsiveness */
+    @media (max-width: 600px) {
+      body {
+        height: auto;
+        padding: 20px;
+      }
+      .card {
+        width: 90%;
+        padding: 15px;
+      }
+      .card input,
+      .card button {
+        width: 100%;
+      }
+      .card h1 {
+        font-size: 24px;
+      }
+    }
+    </style>
+</head>
+<body>
+    <center>
+      <div class="card">
+       <h1>Signup Page</h1>
+       <form action="home.html" method="get">
+      
+       <label for="username">UserName:</lable>
+       <input type="text" id="username" name="username" required>
+       <br>
+       <label for="email">Email Id:</lable>
+       <input type="email" id="email" name="email" required>
+       <br>
+       <label for="password">Password:</lable>
+       <input type="password" id="password" name="password" required>
+       <br>
+       <input type="submit" value="Create Account">
+       <br><br>
+       <a href="login.html">Already have an account? Login here</a>
+       </form>
+    
+      </div>
+    </center>
+</body>
+</html>
